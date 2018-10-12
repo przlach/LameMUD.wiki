@@ -14,3 +14,8 @@ TODO:
 * * * change chatroom name
 * * * change chatroom password
 * * * separate login (used to log in) from nickname (how others see you)
+* MUD Logic:
+* * Rooms
+* * Characters
+* * Game
+* * Inventory (and its ability to be contained by something)
