@@ -1,3 +1,3 @@
 Welcome to the LameMUD wiki!
 
-* roadmap
+* [roadmap](https://github.com/przlach/LameMUD/wiki/Roadmap)
