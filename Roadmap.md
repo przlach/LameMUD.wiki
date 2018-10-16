@@ -1,5 +1,4 @@
 TODO:
-* Refactor User so it uses SmartDouble and SmartString
 * Add new platforms:
 * * Discord
 * * Kik
@@ -20,3 +19,6 @@ TODO:
 * * Game
 * * Inventory (and its ability to be contained by something)
 * Move tests of Database from other repo to here ( ? )
+***
+DONE:
+* Refactor User so it uses SmartDouble and SmartString
